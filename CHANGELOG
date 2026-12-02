@@ -1,0 +1,550 @@
+commit c736c9b5e2a1c9c67a22a9baae8926450428fe7b (HEAD -> dev, origin/dev)
+Author: mbvgua <mbvgua+dev@gmail.com>
+Date:   Fri Sep 4 07:26:14 2026 +0300
+
+    refactor: cleanup old files
+    
+    CHANGES:
+    - begin working on the project afresh, this means cleaning up and
+      removing old files. this is a clean rewrite, hence iintend to rewrite
+      everything from scratch, not using any of the old architecture in any
+      way whatsoever.
+
+commit fccf8691470e0c15df7ee920dfb82a9a7efb1e94
+Author: mbvgua <mbvgua+dev@gmail.com>
+Date:   Sat Aug 22 19:58:19 2026 +0300
+
+    refactor: get ready for the rewrite
+
+commit 02518582032c7f4464eb58869c322f8a4fa6fabf (origin/main, origin/HEAD, main)
+Merge: b2ccc89 cd46aaa
+Author: Mbugua. <105845499+mbuguadouglas@users.noreply.github.com>
+Date:   Wed Sep 4 10:46:08 2024 +0300
+
+    Merge pull request #4 from mbuguadouglas/staging
+    
+    modify the README.md file
+
+commit cd46aaae2d6a704fb7d5856d010dd4901c1ac99d
+Author: mbvgua <105845499+mbvgua@users.noreply.github.com>
+Date:   Wed Sep 4 10:26:02 2024 +0300
+
+    modify the README.md file
+
+commit 507ddd81ad6e530d91102b6530a3fc23c7140837
+Author: mbvgua <105845499+mbvgua@users.noreply.github.com>
+Date:   Wed Sep 4 10:22:00 2024 +0300
+
+    modify the README.md
+    
+    add information into the README.md allowing for the easier contribution
+
+commit b2ccc89f7184f24b76725c6f2e4121ed4c0dd779
+Author: mbvgua <105845499+mbvgua@users.noreply.github.com>
+Date:   Fri Jul 26 20:12:04 2024 +0300
+
+    :muscle: allow for create and read operations in users,views, incidents and polls services
+
+commit f80d550a24025bc19709b07d91e6a919e0a1a5e5
+Author: mbvgua <105845499+mbvgua@users.noreply.github.com>
+Date:   Wed Jul 24 16:31:35 2024 +0300
+
+    add registration and login using NGRX
+
+commit 69e8809045c1cba2e365205dc56234133d6ff676
+Author: mbvgua <105845499+mbvgua@users.noreply.github.com>
+Date:   Wed Jul 24 16:11:30 2024 +0300
+
+    NgRX worked!!
+
+commit fe7665e74610d4c8fe35dbe757b2c3b9393978f9
+Author: mbvgua <105845499+mbvgua@users.noreply.github.com>
+Date:   Wed Jul 24 15:42:34 2024 +0300
+
+    took a whole day trying to add NgRX only to find out they do not work. It was pretty nice ;)
+
+commit 9d46138c99f803626e0c28b3d91bf666c86800f5
+Author: mbvgua <105845499+mbvgua@users.noreply.github.com>
+Date:   Wed Jul 24 02:27:58 2024 +0300
+
+    begin working on state management using NgRX
+
+commit b562ee2ba86002c59c600afcdd3d678583747df9
+Author: mbvgua <105845499+mbvgua@users.noreply.github.com>
+Date:   Wed Jul 24 02:27:09 2024 +0300
+
+    remove files being build at runtime by flask, by adding them to the .gitignore file
+
+commit 1880256ea8fea72cb8411de7bd62fdb22ed6a0a9
+Author: mbvgua <105845499+mbvgua@users.noreply.github.com>
+Date:   Wed Jul 24 01:26:29 2024 +0300
+
+    using tokens from the backend, modify user functionality in frontend based on the roles
+
+commit 14e761706ebf58b9157151f5f34a38ab33bd7bf7
+Author: mbvgua <105845499+mbvgua@users.noreply.github.com>
+Date:   Tue Jul 23 22:17:54 2024 +0300
+
+    :muscle: use an alternative routerlink  method allowing for the display of user id in the webpage url
+
+commit 731e32380e776b694f1342e6a0e93236f50f5f91
+Author: mbvgua <105845499+mbvgua@users.noreply.github.com>
+Date:   Tue Jul 23 21:10:24 2024 +0300
+
+    allow reading of tokens from the backend allowing for role based navigation in the navigation bar
+    
+    also create the authService, allowing for communication with the backend
+
+commit 8f0ddc4a592e154af3f13b5b26af23f9d2e11d32
+Author: mbvgua <105845499+mbvgua@users.noreply.github.com>
+Date:   Tue Jul 23 07:30:48 2024 +0300
+
+    modify the register and login component to allow communication with the backend
+    
+    did not fully achive this. returns a typeError:null error. trying to fix this
+
+commit 6bcbf44215a6f6553d6fc29e34e9bae072702a55
+Author: mbvgua <105845499+mbvgua@users.noreply.github.com>
+Date:   Tue Jul 23 04:55:11 2024 +0300
+
+    enable cors to allow for communication with the frontend
+
+commit 4deb604b43945a459d85e7dfd424202f9a8adf69
+Author: mbvgua <105845499+mbvgua@users.noreply.github.com>
+Date:   Tue Jul 23 04:01:24 2024 +0300
+
+    remove the uneccessary routes in the main app.py file
+
+commit c18a9f807a561cc5fccd2191cfa865dab526f8a4
+Author: mbvgua <105845499+mbvgua@users.noreply.github.com>
+Date:   Mon Jul 22 12:34:02 2024 +0300
+
+    :muscle: modify educate-chat endpoint allowing the user to communicate and get a reponse from an ai model
+
+commit 54379695afcb76657e6bb45620217bcbe1b583f0
+Author: mbvgua <105845499+mbvgua@users.noreply.github.com>
+Date:   Mon Jul 22 12:32:40 2024 +0300
+
+    modify users in the db
+
+commit e40cdb71f15c9dd693b8310d8f5708999ebba2f4
+Author: mbvgua <105845499+mbvgua@users.noreply.github.com>
+Date:   Mon Jul 22 07:38:08 2024 +0300
+
+    :curly_loop: change tablename in educate-chat query
+
+commit 39075907ff0cda12e9929509d2d3671839f35960
+Author: mbvgua <105845499+mbvgua@users.noreply.github.com>
+Date:   Mon Jul 22 07:36:45 2024 +0300
+
+    :open_file_folder: modify the aiChats functionality
+    
+    change the openAi table to aiChats. and also add all the necessary stored procedures for addingChats, deletingChats, getChat, getChats
+
+commit 0a5c307c6a352d2d60b985ace6f371c4e5f362cc
+Author: mbvgua <105845499+mbvgua@users.noreply.github.com>
+Date:   Mon Jul 22 01:22:51 2024 +0300
+
+    :moyai: modify the polls table byt removing the description column.
+
+commit e31138cf30728429e9eb1caafedd50e8cf3ff21a
+Author: mbvgua <105845499+mbvgua@users.noreply.github.com>
+Date:   Sun Jul 21 23:35:26 2024 +0300
+
+    :trident: create endpoint to get chat with the AI model as it communicates with the database
+
+commit a5c96157b245824a044c0f168d2804d2fdd40cfe
+Author: mbvgua <105845499+mbvgua@users.noreply.github.com>
+Date:   Sun Jul 21 21:05:33 2024 +0300
+
+    :seedling: perform basic CR operations on the users table. which is  what will be used on the ai table
+
+commit df3d94be1bd036e6c48fbc11e7ebd46571618d24
+Author: mbvgua <105845499+mbvgua@users.noreply.github.com>
+Date:   Sun Jul 21 20:05:23 2024 +0300
+
+    :snowflake: display all the users from the db onto a basic html page
+    
+    next is to refractor the code to be able to display users based on a specific url
+
+commit 444ce023a404db3c1291e48b60bbe518c44488af
+Author: mbvgua <105845499+mbvgua@users.noreply.github.com>
+Date:   Sun Jul 21 18:17:54 2024 +0300
+
+    :muscle: link my app.py file to my mssql database
+    
+    also create a basic template code for communication with my database
+
+commit 0d95873b4f49138ddd5ddf5bb59309e3e0024689
+Author: mbvgua <105845499+mbvgua@users.noreply.github.com>
+Date:   Sun Jul 21 15:12:23 2024 +0300
+
+    :tada: create the basic routes in the flask app. allowing for adding and getting the users. Yet to connect to the database
+
+commit 38e23ed1ee3d4885dea0c970c068652f15dea283
+Author: mbvgua <105845499+mbvgua@users.noreply.github.com>
+Date:   Sun Jul 21 04:34:21 2024 +0300
+
+    :hour_glass: modify the forgot and change paswword endpoints
+
+commit 45598c35f985cac3d8a34f3a026051fb1492f0dc
+Author: mbvgua <105845499+mbvgua@users.noreply.github.com>
+Date:   Sun Jul 21 04:32:13 2024 +0300
+
+    :snowflake: add the newUser, forgotPassword and userSendOff functionalities
+    
+    supposed to work on the forgot password on to redirect you to changing your password within the app
+
+commit 03301a643df099e0c383239dffe9d627dafc6739
+Author: mbvgua <105845499+mbvgua@users.noreply.github.com>
+Date:   Sun Jul 21 03:20:14 2024 +0300
+
+    :ferris_wheel: modify the change an forgot password logic.
+    
+    if a user forgets their password, they input their email after which  a validation link will be sent to it and upon clicking redirected to a page to reset it. Same as on in which a user already logged in can access. on it they will input the new password and confirm and having done so will have updated their password.
+
+commit a383c98d38c705ddd287e2373d082b6c94b150c6
+Author: mbvgua <105845499+mbvgua@users.noreply.github.com>
+Date:   Sun Jul 21 02:49:54 2024 +0300
+
+    :person_fencing: add custom validation messages for all inputs
+
+commit 9520d5c374255030973db70f7983df6447cb2cb7
+Author: mbvgua <105845499+mbvgua@users.noreply.github.com>
+Date:   Sun Jul 21 02:31:08 2024 +0300
+
+    :raised_hands: ensure the welcome new user background service is working with the correct logic
+
+commit a2c9c9a12f6fd11735238ab6abb3c34a499b1af5
+Author: mbvgua <105845499+mbvgua@users.noreply.github.com>
+Date:   Sat Jul 20 15:43:43 2024 +0300
+
+    :game_die: change the name of poll controllers functions for easir understandability
+
+commit 775914e49a81eb41d4e3412ee45d42e6745be3c7
+Author: mbvgua <105845499+mbvgua@users.noreply.github.com>
+Date:   Sat Jul 20 15:33:49 2024 +0300
+
+    :mahjong: create the database schema and all related functionality for sending an email to a newly registered user
+    
+    its however not working. says the email has been sent but my email is still empty
+
+commit e8d3dc478698a21ff6a6b63f50ef5107d32214dd
+Author: mbvgua <105845499+mbvgua@users.noreply.github.com>
+Date:   Fri Jul 19 19:37:09 2024 +0300
+
+    :snowflake: handle the votes
+    
+    a table linked via a foreign key to the polls. it handles addingVotes, updating votes,getAllVotes,getVotes tied to a pecific poll, and deleting votes
+
+commit 1cbf08a1ffcaa9df8fe330efb9ec8fe61b333163
+Author: mbvgua <105845499+mbvgua@users.noreply.github.com>
+Date:   Fri Jul 19 18:00:34 2024 +0300
+
+    :tada: use joi on polls to ensure you cannot pass a value with a comma within
+    
+    this eliminated the possible vulnerability within my code, ensuring official cannot even if they trie to pass in a choice that contains commas. fullstops are however allowed as they do not break the code
+
+commit c519240aec609ce5fb9a784256570ec2c04454d1
+Author: mbvgua <105845499+mbvgua@users.noreply.github.com>
+Date:   Fri Jul 19 17:53:32 2024 +0300
+
+    :muscle: modify the adding polls functionality
+    
+    achieve adding of poll choices in main polls table. this is by modifying the code in the pollsController to change data received from the json as an array into a CSV before sending it to the database. this worked well with the only drawback being that you cannot pass choices with commas within as the code would break.
+
+commit 415eca2babb68f0243ca8a889651beb0a897ca9c
+Author: mbvgua <105845499+mbvgua@users.noreply.github.com>
+Date:   Thu Jul 18 19:22:56 2024 +0300
+
+    :shell: incorporate token authentication to allow for role based authentication
+
+commit 6a7ff92b34370c5b2f0143bf11df5e95e2e526f0
+Author: mbvgua <105845499+mbvgua@users.noreply.github.com>
+Date:   Thu Jul 18 15:10:00 2024 +0300
+
+    :hour_glass: implement all the polls functionality
+    
+    addPoll, getPolls, getPoll,deletePoll,closePoll
+
+commit beb2d5eb288fc9c6af3b263cbe156bf747bad21a
+Author: mbvgua <105845499+mbvgua@users.noreply.github.com>
+Date:   Thu Jul 18 04:45:59 2024 +0300
+
+    :seedling: add the incidents controller and its respective functionality
+
+commit 1d0ddfc9c19c578f3272ba3501bbf8dad7d0c711
+Author: mbvgua <105845499+mbvgua@users.noreply.github.com>
+Date:   Thu Jul 18 03:37:00 2024 +0300
+
+    :muscle: add the view controllers
+    
+    create controller for addViews,getView,getViews,updateView,deleteView,approveView and the accompanying rotes,validation schema and collections
+
+commit b140c6fc3a7171ed4c4692b0ce7d40ddfa72aaeb
+Author: mbvgua <105845499+mbvgua@users.noreply.github.com>
+Date:   Wed Jul 17 22:30:03 2024 +0300
+
+    :tada: complete the authControllers
+    
+    add forgotPassword, updateUser, deleteUser. next step is adding a token to regulate who has acces to certain functionalities
+
+commit eb66a2075b4f6c85ceff65dd9427e09192971858
+Author: mbvgua <105845499+mbvgua@users.noreply.github.com>
+Date:   Wed Jul 17 21:57:16 2024 +0300
+
+    :moyai: add getUserById, getUserByEmail, getUsers and changePassword functionality
+    
+    the changePassword and getUserByEmail will be used together to allow the user to reset their password
+
+commit 54e549920fad8d0974e42acd61c42fdb64155e58
+Author: mbvgua <105845499+mbvgua@users.noreply.github.com>
+Date:   Wed Jul 17 20:20:13 2024 +0300
+
+    :game_die: achieve user login and registration functionality
+
+commit 5334d62dcfe1e465a11551546d57ba9b9a4bba33
+Author: mbvgua <105845499+mbvgua@users.noreply.github.com>
+Date:   Wed Jul 17 13:35:30 2024 +0300
+
+    :shell: document the database
+    
+    create all the tables(users,views,incidents,polls,pollVotes,openAi) and their respective stored procedures. except for theopenAi table. to be worked on later
+
+commit 09b09de10a13a4f8b0ac21800f896e0cacdbf529
+Author: mbvgua <105845499+mbvgua@users.noreply.github.com>
+Date:   Tue Jul 16 18:30:35 2024 +0300
+
+    :trident: create the project backend folder structure
+
+commit a69dab8e6641de562811ce7dce4579a3129e197f
+Author: mbvgua <105845499+mbvgua@users.noreply.github.com>
+Date:   Tue Jul 16 12:43:45 2024 +0300
+
+    :yarn: add the wakatime project extension to track activity
+
+commit 5f1016f1cf89c7e1e2608c67cf5841c357126584
+Author: mbvgua <105845499+mbvgua@users.noreply.github.com>
+Date:   Tue Jul 16 12:37:18 2024 +0300
+
+    :muscle: fix bug on the navbar section
+    
+    removed bug. was a tailwind css initializations that were preventing the main style.css file from running. also style the admin page for better visual layout
+
+commit e6a3e4c4a0a653114cba0f07e036588cfc7413ac
+Author: mbvgua <105845499+mbvgua@users.noreply.github.com>
+Date:   Tue Jul 16 04:16:59 2024 +0300
+
+    :stars: style the admin page
+
+commit 7ade32adc8a11aa8658fd77bcaec8bbce67fac83
+Author: mbvgua <105845499+mbvgua@users.noreply.github.com>
+Date:   Mon Jul 15 23:26:30 2024 +0300
+
+    :game_die: change the sidebar styling on the educate-chat page
+
+commit b5877195e19cb7580aebb3222e5b05acd24467ca
+Author: mbvgua <105845499+mbvgua@users.noreply.github.com>
+Date:   Mon Jul 15 22:07:45 2024 +0300
+
+    :golf: properly style the dashboard page
+    
+    a bug came up where the screen shrinks to a certain ratio leaving a giant pile of whitespace on the right. unsure how to resolve this
+
+commit 29d31ed4cf3ae785cb18d4e981f955bbeb097d48
+Author: mbvgua <105845499+mbvgua@users.noreply.github.com>
+Date:   Mon Jul 15 16:53:05 2024 +0300
+
+    :snowflake: add the landing dashboard page
+
+commit 6254c99639d49cc75a33e6f2ce368ccd3a6d3096
+Author: mbvgua <105845499+mbvgua@users.noreply.github.com>
+Date:   Mon Jul 15 15:10:05 2024 +0300
+
+    :mechanical_arm: add responsiveness to the polls, views and incidents pages
+
+commit 0339b44c78fe8828a23e2a88ec5b98ee81c81252
+Author: mbvgua <105845499+mbvgua@users.noreply.github.com>
+Date:   Mon Jul 15 14:06:39 2024 +0300
+
+    :muscle: make the homepage responsive
+
+commit 76b9ab5c82a7bc4bb5654dd103944bc82bb9536b
+Author: mbvgua <105845499+mbvgua@users.noreply.github.com>
+Date:   Mon Jul 15 07:47:55 2024 +0300
+
+    get the polls working visually
+
+commit 0d698dfe85670a64d2f8bbe3289b3361781d13af
+Author: mbvgua <105845499+mbvgua@users.noreply.github.com>
+Date:   Mon Jul 15 06:20:19 2024 +0300
+
+    :dart: fix bug with card overflow in views,incidents and polls
+
+commit 67c13a3c2fab2353dba7f8b347ef1d71adf1ca38
+Author: mbvgua <105845499+mbvgua@users.noreply.github.com>
+Date:   Sun Jul 14 23:17:22 2024 +0300
+
+    :snowflake: add and style the sidebar
+    
+    add the sidebar to the admin component and educate component. to style it properly later
+
+commit 46ea3c5b0097465b006eb7cb97c3a1376fc5e891
+Author: mbvgua <105845499+mbvgua@users.noreply.github.com>
+Date:   Sun Jul 14 19:18:05 2024 +0300
+
+    :golf: style the polls component
+
+commit 7dfb7ff65c7cf5893fe46df72f7ecabef19a670e
+Author: mbvgua <105845499+mbvgua@users.noreply.github.com>
+Date:   Sun Jul 14 15:05:38 2024 +0300
+
+    :anchor: add the educate and the chatbot page
+    
+    to add the sidebar section later. proved quite challenging to make it responsive
+
+commit c40e2e09097c85dbb4ae6c1a3d641eb9ba371d17
+Author: mbvgua <105845499+mbvgua@users.noreply.github.com>
+Date:   Sun Jul 14 03:22:15 2024 +0300
+
+    :tada: able to style images in views,incidents and educate
+    
+    elegently style the images that had an issue. new bug arrived, overflow-y on the brief div reduces the size of my container cards. only in the views page as experimental. to update the rest on fixing bug
+
+commit 045ed964c2a97e708b3ba9b21cc2385c5c0eafec
+Author: mbvgua <105845499+mbvgua@users.noreply.github.com>
+Date:   Sun Jul 14 01:46:56 2024 +0300
+
+    :mahjong: create the chatGPT education page
+    
+    also place logo in the dashboard component
+
+commit 2e968d7f527820d27e26ef3b75368d15712531a2
+Author: mbvgua <105845499+mbvgua@users.noreply.github.com>
+Date:   Sat Jul 13 18:59:49 2024 +0300
+
+    :izakaya_lantern: modify the getting summary logic
+    
+    officials get a brief popup summary on clicking the button, with an added optional of chatting with the db on the educate-chat component
+
+commit f1a0c8c627eef06d2d0b862ab5e52a62a63cfb6c
+Author: mbvgua <105845499+mbvgua@users.noreply.github.com>
+Date:   Sat Jul 13 18:23:27 2024 +0300
+
+    :snowflake: add the incidents page for both citizens and officials
+    
+    similar to the views page. will finetune with specifics later. what will be in the form. how summary is gotten and such
+
+commit e5c077e27ebadb735deab29548706e55324e159d
+Author: mbvgua <105845499+mbvgua@users.noreply.github.com>
+Date:   Sat Jul 13 18:07:22 2024 +0300
+
+    :book: add the popup forms functionality
+    
+    get summary and add view will have a popup form on clicking on the views page
+
+commit 3e67708f23cf8f41233da93b9b49208b987298ab
+Author: mbvgua <105845499+mbvgua@users.noreply.github.com>
+Date:   Sat Jul 13 17:00:13 2024 +0300
+
+    :dart: complete styling the views page
+    
+    planning on using role based auth, hence placed both the government officials functionality and that for the citizen on the same page. passing tokens with roles from the backend will allow me to hide some details based on users role
+
+commit adfe35bffc9dc4e54b707dd239fb9a311c84c5be
+Author: mbvgua <105845499+mbvgua@users.noreply.github.com>
+Date:   Sat Jul 13 15:47:45 2024 +0300
+
+    :moyai: restructure the entire application
+    
+    remove the individual components and allow for shared pages, dependig on the user roles
+
+commit 3d583b9027c06dc7e35f657a5d6c321b2cec4faa
+Author: mbvgua <105845499+mbvgua@users.noreply.github.com>
+Date:   Sat Jul 13 08:45:17 2024 +0300
+
+    :generate all the citizen webpages:
+    
+    currently blank components. begin building progressively
+
+commit 3af333b49526b23005c1ffa54540323bd18a9cc6
+Author: mbvgua <105845499+mbvgua@users.noreply.github.com>
+Date:   Sat Jul 13 07:59:14 2024 +0300
+
+    :link: create the registered users navbar
+
+commit bbb7e3b132c940d0e856f3f4afa5ef250fe95d99
+Author: mbvgua <105845499+mbvgua@users.noreply.github.com>
+Date:   Sat Jul 13 06:04:46 2024 +0300
+
+    :man_cartwheeling: add the testimonials slider
+    
+    apparently has a bug, whereby it only displays one card instead of all
+
+commit ad4637cf268264b7a2aa5a647e6e8fb41ddd8615
+Author: mbvgua <105845499+mbvgua@users.noreply.github.com>
+Date:   Sat Jul 13 03:11:37 2024 +0300
+
+    :moyai: add the footer section
+
+commit 87ae66ef25a398ce4c82932e5f3fbdfd8b4aac77
+Author: mbvgua <105845499+mbvgua@users.noreply.github.com>
+Date:   Sat Jul 13 01:20:07 2024 +0300
+
+    :golf: get the slider working
+
+commit e246a1a871ca559d6fe19fdeed1d054f9a2e9f1a
+Author: mbvgua <105845499+mbvgua@users.noreply.github.com>
+Date:   Fri Jul 12 23:57:47 2024 +0300
+
+    :electric_plug: change the navbar styling
+
+commit 663c13f5dc59d609823af7e1d2e9dfac87190930
+Author: mbvgua <105845499+mbvgua@users.noreply.github.com>
+Date:   Fri Jul 12 23:02:35 2024 +0300
+
+    :8ball: properly style the hero homepage section
+
+commit 1fb62ca68f4dfeec79feaeff46d1d368d57ea979
+Author: mbvgua <105845499+mbvgua@users.noreply.github.com>
+Date:   Fri Jul 12 06:16:49 2024 +0300
+
+    :stars: add routing to the navigation bar
+
+commit 83a4d92b2ecf2efa24ef60629d181eacb3ca83b7
+Author: mbvgua <105845499+mbvgua@users.noreply.github.com>
+Date:   Thu Jul 11 21:44:05 2024 +0300
+
+    :link: add ngrx package to handle state management
+
+commit a0e92d4593b9c22b0e0e25de621546e6f08f190d
+Author: mbvgua <105845499+mbvgua@users.noreply.github.com>
+Date:   Wed Jul 10 22:17:40 2024 +0300
+
+    :moyai: add the main structure and basic styling for auth pages
+
+commit c33002c1b36ab4cfe27c11fbf8d388b2cbb3eb3f
+Author: mbvgua <105845499+mbvgua@users.noreply.github.com>
+Date:   Wed Jul 10 12:50:35 2024 +0300
+
+    :construction: build the homepage structure
+
+commit dd6b3c5689da16640c0b4d55be4eaf8a022054dd
+Author: mbvgua <105845499+mbvgua@users.noreply.github.com>
+Date:   Wed Jul 10 00:21:38 2024 +0300
+
+    :trident: create basic auth forms
+    
+    login,signup,forgot-password and the using google route
+
+commit 9e35d04cb2078d2401244b17677a6b7bd106e59e
+Author: mbvgua <105845499+mbvgua@users.noreply.github.com>
+Date:   Sun Jul 7 12:28:09 2024 +0300
+
+    :crossed_flags: create the project starter files
+
+commit 98159a765349e492133694cf0401aaddb09d35f7
+Author: mbvgua <105845499+mbvgua@users.noreply.github.com>
+Date:   Sat Jul 6 20:11:41 2024 +0300
+
+    Initial commit
